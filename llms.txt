@@ -1,0 +1,6 @@
+# Tokrim Terminal Compressor
+> Intelligent terminal output compressor for LLMs and coding agents.
+
+- Repo: https://github.com/TheMoonlightLabs/tokrim-pi
+- SKILL.md: /SKILL.md
+- Purpose: Prevent token bloat from raw terminal / CI / compiler outputs.
